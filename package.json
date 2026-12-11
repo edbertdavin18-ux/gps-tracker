@@ -1,0 +1,8 @@
+{
+  "name": "gps-tracker-pendaki",
+  "version": "1.0.0",
+  "description": "Server GPS Tracker Pendaki (ESP32 + GPS)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
